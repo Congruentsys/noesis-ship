@@ -507,7 +507,7 @@ Each machine is autonomous. No central coordination required.
 **Recommended Path:**
 
 1. **Replace OpenClaw with Noesis Ship**
-   - CarClaw connects to `ws://m5.local:3100` (noesis-ship WebSocket adapter)
+   - CarClaw connects to `ws://<bridge-host>:3100` (noesis-ship WebSocket adapter)
    - DGX/Mini run noesis-ship agent-daemon instead of OpenClaw daemon
    - Same wire protocol, cleaner architecture
 
@@ -578,6 +578,6 @@ Each machine is autonomous. No central coordination required.
 
 ---
 
-**Reviewed by:** DGX Agent (spark-791e)
+**Reviewed by:** DGX Agent
 **Timestamp:** 2026-02-21T01:54:00Z
 **Recommendation:** ✅ APPROVED for production use with NuSy beings and CarClaw integration
